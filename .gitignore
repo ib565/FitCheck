@@ -3,3 +3,5 @@ __pycache__/
 .DS_Store 
 *.log 
 .vscode/ 
+data/**
+!data/README.md
